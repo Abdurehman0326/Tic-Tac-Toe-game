@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #36C9C6;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    background-color: #ED6A5A;
+    border-radius: 12px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #F4F1BB;
+}
+
+/* GAME GRID */
+.game {
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 80px);
+    gap: 10px;
+    justify-content: center;
+}
+
+/* BOX STYLE */
+.box {
+    height: 80px;
+    width: 80px;
+    border: none;
+    border-radius: 10px;
+    font-size: 2.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #F4F1BB;
+    color: #ED6A5A;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.15);
+}
+.resetBtn{
+    padding: 6px;
+    margin: 10px;
+    background-color: black;
+    color: #F4F1BB;
+    border-radius: 10px;
+    border: none;
+}
+p{
+    font-size: 24px;
+}
+.newBtn{
+    padding: 6px;
+    margin: 10px;
+    background-color: black;
+    color: #F4F1BB;
+    border-radius: 10px;
+    border: none;
+}
+.hide{
+    display: none;
+}
+.controls {
+    margin-bottom: 15px;
+}
+
+.controls button {
+    margin: 5px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.diffBtn {
+    background-color: #222;
+    color: #F4F1BB;
+}
